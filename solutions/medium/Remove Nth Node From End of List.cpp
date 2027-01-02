@@ -3,24 +3,22 @@
             // Language: C++
             // Link: https://leetcode.com/problems/remove-nth-node-from-end-of-list/
 
-            temp = temp->next;
-        while(temp != NULL){
-            count++;
-        ListNode* temp = head;
-
-        // First traversal :- identify the size of linked list
-
-        int count = 0;
-    ListNode* removeNthFromEnd(ListNode* head, int n) {
         }
-        
-        // storing the size of linkelist
-        int size = count;
+            temp = temp->next;      // move forward
+        for(int i=1 ; i < start - 1 ; i++){
 
-        // 
-        int start = size - n + 1;
+        // return head;
+        // delete nodeToDelete;
+        // temp->next = nodeToDelete->next;
+        // ListNode* nodeToDelete = temp->next;
+        // // Delete the target node
 
-        count = 0;
-        
-        // Edge case: delete head
-        if(start == 1) {
+        // ListNode* prev = temp;
+        // temp = temp->next->next;
+        // delete prev->next;
+
+        // return head;
+
+        // Delete the target node
+        ListNode* nodeToDelete = temp->next;
+        temp->next = nodeToDelete->next;
